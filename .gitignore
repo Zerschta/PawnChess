@@ -1,0 +1,57 @@
+# ============================
+# Build-Ausgaben (IMMER ignorieren)
+# ============================
+**/bin/
+**/obj/
+**/[Dd]ebug/
+**/[Rr]elease/
+**/*.pdb
+**/*.tlog
+**/*.cache
+
+# ============================
+# Visual Studio temporär
+# ============================
+.vs/
+
+# ============================
+# User-spezifische Dateien
+# ============================
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+# ============================
+# Logs / Temp
+# ============================
+*.log
+*.tmp
+
+# ============================
+# Environment
+# ============================
+.env
+
+# ============================
+# CMake / Vendor Builds
+# ============================
+vendor/**/bin/
+vendor/**/obj/
+vendor/**/cmake/
+
+# ============================
+# Optional: VS Code Settings (falls du sie behalten willst, auskommentieren)
+# ============================
+# .vscode/
+
+# ============================
+# WICHTIG: Projektdateien NICHT ignorieren
+# ============================
+!*.sln
+!*.csproj
+!*.props
+!*.targets
+!*.json
+!*.md
